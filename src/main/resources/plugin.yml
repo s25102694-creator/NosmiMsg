@@ -1,0 +1,37 @@
+name: NosmiMsg
+version: 1.0.0
+main: ru.nosmiworld.nosmimsg.NosmiMsg
+api-version: '1.21'
+author: Nosmiworld
+description: Красивые личные сообщения с антиспамом и перекрытием EssentialsX
+
+commands:
+  msg:
+    description: Отправить личное сообщение игроку
+    aliases: [m, tell, w, whisper, pm, emsg, etell, ewhisper]
+  reply:
+    description: Ответить на последнее личное сообщение
+    aliases: [r, ereply]
+  msgtoggle:
+    description: Включить/выключить приём личных сообщений
+    aliases: [pmtoggle, togglemsg]
+  socialspy:
+    description: Просмотр личных сообщений игроков
+    permission: nosmimsg.spy
+  nosmimsg:
+    description: Перезагрузка конфига NosmiMsg
+    permission: nosmimsg.admin
+
+permissions:
+  nosmimsg.bypass.cooldown:
+    description: Обход антиспама на 3 секунды
+    default: op
+  nosmimsg.bypass.toggle:
+    description: Писать игрокам с отключённым ЛС
+    default: op
+  nosmimsg.spy:
+    description: Просмотр чужих ЛС
+    default: op
+  nosmimsg.admin:
+    description: Перезагрузка конфига
+    default: op
