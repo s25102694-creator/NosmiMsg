@@ -1,0 +1,50 @@
+# Конфигурация NosmiMsg для сервера Nosmiworld (Paper 1.21.4)
+# Поддерживается формат MiniMessage (<gradient:...>, <hover:...>, <click:...>)
+
+settings:
+  # Антиспам-задержка между сообщениями в секундах
+  cooldown-seconds: 3.0
+  # Перехватывать команды до EssentialsX на уровне пакетов/событий
+  override-essentials: true
+  # Очищать историю /r при выходе собеседника с сервера
+  clear-reply-on-quit: false
+
+sounds:
+  send:
+    enabled: true
+    sound: "ENTITY_EXPERIENCE_ORB_PICKUP"
+    volume: 0.6
+    pitch: 1.4
+  receive:
+    enabled: true
+    sound: "BLOCK_NOTE_BLOCK_PLING"
+    volume: 0.8
+    pitch: 1.8
+  error:
+    enabled: true
+    sound: "ENTITY_VILLAGER_NO"
+    volume: 0.7
+    pitch: 1.0
+
+messages:
+  # Формат для отправителя (Вы -> Получатель)
+  format-send: "<dark_gray>[<gradient:#ff6a00:#ee0979>ЛС</gradient><dark_gray>] <gray>Вы <dark_gray>➔ <hover:show_text:'<gray>Нажмите, чтобы написать ещё раз'><click:suggest_command:'/msg <target> '><#ffae42><target></click></hover><dark_gray>: <white><message>"
+
+  # Формат для получателя (Отправитель -> Вам)
+  format-receive: "<dark_gray>[<gradient:#ff6a00:#ee0979>ЛС</gradient><dark_gray>] <hover:show_text:'<gray>Нажмите, чтобы ответить <white><sender>'><click:suggest_command:'/msg <sender> '><#ffae42><sender></click></hover> <dark_gray>➔ <gray>Вам<dark_gray>: <white><message>"
+
+  # Формат для админов со включённым /socialspy
+  format-spy: "<dark_gray>[<red>SPY</red>] <gray><sender> <dark_gray>➔ <gray><target><dark_gray>: <italic><gray><message>"
+
+  usage-msg: "<dark_gray>[<gradient:#ff6a00:#ee0979>ЛС</gradient><dark_gray>] <gray>Использование: <#ffae42>/msg <ник> <сообщение>"
+  usage-reply: "<dark_gray>[<gradient:#ff6a00:#ee0979>ЛС</gradient><dark_gray>] <gray>Использование: <#ffae42>/r <сообщение>"
+  player-not-found: "<dark_gray>[<gradient:#ff6a00:#ee0979>ЛС</gradient><dark_gray>] <red>Игрок <white><target> <red>не в сети!"
+  self-message: "<dark_gray>[<gradient:#ff6a00:#ee0979>ЛС</gradient><dark_gray>] <red>Нельзя отправить сообщение самому себе!"
+  no-reply-target: "<dark_gray>[<gradient:#ff6a00:#ee0979>ЛС</gradient><dark_gray>] <red>Вам ещё никто не писал, либо собеседник вышел."
+  cooldown: "<dark_gray>[<gradient:#ff6a00:#ee0979>ЛС</gradient><dark_gray>] <red>Подождите <white><time> сек. <red>перед отправкой следующего сообщения!"
+  target-toggled: "<dark_gray>[<gradient:#ff6a00:#ee0979>ЛС</gradient><dark_gray>] <red>Игрок <white><target> <red>отключил личные сообщения."
+  toggle-on: "<dark_gray>[<gradient:#ff6a00:#ee0979>ЛС</gradient><dark_gray>] <green>Личные сообщения включены."
+  toggle-off: "<dark_gray>[<gradient:#ff6a00:#ee0979>ЛС</gradient><dark_gray>] <red>Личные сообщения выключены."
+  spy-on: "<dark_gray>[<red>SPY</red>] <green>Режим прослушки ЛС включён."
+  spy-off: "<dark_gray>[<red>SPY</red>] <red>Режим прослушки ЛС выключен."
+  reloaded: "<dark_gray>[<gradient:#ff6a00:#ee0979>ЛС</gradient><dark_gray>] <green>Конфигурация NosmiMsg успешно перезагружена!"
